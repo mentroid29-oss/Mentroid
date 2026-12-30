@@ -1,25 +1,44 @@
-
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://www.mentroid.co.in/</loc>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://www.mentroid.co.in/about.html</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.mentroid.co.in/services.html</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.mentroid.co.in/contact.html</loc>
-    <priority>0.8</priority>
-  </url>
-
+<url>
+<loc>https://www.mentroid.co.in</loc>
+<lastmod>2026-12-30T06:16:52.025Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://www.mentroid.co.in/about</loc>
+<lastmod>2026-12-30T06:16:52.025Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.mentroid.co.in/services</loc>
+<lastmod>2026-12-30T06:16:52.025Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.mentroid.co.in/solutions</loc>
+<lastmod>2026-12-30T06:16:52.025Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.mentroid.co.in/expertise</loc>
+<lastmod>2026-12-30T06:16:52.025Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.mentroid.co.in/industries</loc>
+<lastmod>2026-12-30T06:16:52.025Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.mentroid.co.in/contact</loc>
+<lastmod>2026-12-30T06:16:52.025Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>
